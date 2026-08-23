@@ -76,8 +76,23 @@
     }
     .hero-footer-text { font-size: 0.88rem; color: rgba(255,255,255,0.45); }
     .hero-footer-text span { color: var(--azure-l); font-weight: 600; }
-    .hero-cta { display: inline-block; margin-top: 1.5rem; background: var(--azure2); color: var(--white); padding: 0.85rem 2rem; border-radius: 4px; font-size: 0.88rem; font-weight: 700; text-decoration: none; letter-spacing: 0.04em; transition: background 0.2s, transform 0.2s; }
+    .hero-cta { display: inline-block; background: var(--azure2); color: var(--white); padding: 0.85rem 2rem; border-radius: 4px; font-size: 0.88rem; font-weight: 700; text-decoration: none; letter-spacing: 0.04em; transition: background 0.2s, transform 0.2s; }
     .hero-cta:hover { background: var(--azure-l); transform: translateY(-1px); }
+
+    /* ── HERO CTAs (linha com WhatsApp + diagnósticos) ── */
+    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .diag-cta {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      padding: 0.85rem 1.6rem; border-radius: 4px;
+      font-size: 0.88rem; font-weight: 700; letter-spacing: 0.02em;
+      text-decoration: none; transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .diag-cta.primary { background: var(--azure-l); color: var(--navy); border: 1px solid var(--azure-l); }
+    .diag-cta.primary:hover { background: #4fc4d8; transform: translateY(-1px); }
+    .diag-cta.outline { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.4); }
+    .diag-cta.outline:hover { background: rgba(255,255,255,0.08); border-color: var(--azure-l); transform: translateY(-1px); }
+    .diag-cta .arrow { transition: transform 0.2s; }
+    .diag-cta:hover .arrow { transform: translateX(3px); }
 
     /* ── SECTIONS ── */
     section { padding: 5rem 2rem; }
@@ -218,7 +233,7 @@
       <li><a href="#socios">Sócios</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
-    <a href="https://wa.me/5548991928434?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." class="nav-cta" target="_blank" rel="noopener">Fale conosco</a>
+    <a href="https://wa.me/554831940636?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." class="nav-cta" target="_blank" rel="noopener">Fale conosco</a>
   </nav>
 
   <!-- HERO -->
@@ -236,7 +251,15 @@
       </div>
       <div class="hero-footer-bar">
         <p class="hero-footer-text">Para empresas que cresceram no improviso e precisam operar <span>com metodologia e estrutura.</span></p>
-        <a href="https://wa.me/5548991928434?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." class="hero-cta" target="_blank" rel="noopener">Solicitar proposta via WhatsApp</a>
+        <div class="hero-ctas">
+          <a href="https://wa.me/554831940636?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." class="hero-cta" target="_blank" rel="noopener">Solicitar proposta via WhatsApp</a>
+          <a href="https://prediagnostico.nexxumrh.com.br/" class="diag-cta primary" target="_blank" rel="noopener">
+            Fazer Pré-Diagnóstico <span class="arrow">→</span>
+          </a>
+          <a href="http://disc.nexxumrh.com.br/" class="diag-cta outline" target="_blank" rel="noopener">
+            Fazer Teste DISC <span class="arrow">→</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -453,18 +476,18 @@
       <div class="contato-grid">
         <div class="contato-card">
           <p class="contato-label">WhatsApp</p>
-          <p class="contato-value">(48) 99192-8434</p>
-          <a href="https://wa.me/5548991928434?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." target="_blank" rel="noopener" style="display:inline-block;margin-top:0.75rem;background:var(--azure2);color:var(--white);padding:0.45rem 1rem;border-radius:4px;font-size:0.78rem;font-weight:600;text-decoration:none;">Chamar agora →</a>
+          <p class="contato-value">48 31940636</p>
+          <a href="https://wa.me/554831940636?text=Olá!%20Vim%20pelo%20site%20da%20Nexxum%20e%20gostaria%20de%20solicitar%20uma%20proposta." target="_blank" rel="noopener" style="display:inline-block;margin-top:0.75rem;background:var(--azure2);color:var(--white);padding:0.45rem 1rem;border-radius:4px;font-size:0.78rem;font-weight:600;text-decoration:none;">Chamar agora →</a>
         </div>
         <div class="contato-card">
           <p class="contato-label">E-mail</p>
-          <p class="contato-value">contatonexxum@gmail.com</p>
+          <p class="contato-value">contato@nexxumrh.com.br</p>
           <p class="contato-hint">Envie um e-mail</p>
         </div>
         <div class="contato-card">
           <p class="contato-label">Instagram</p>
-          <p class="contato-value">@nexxumhub</p>
-          <a href="https://instagram.com/nexxumhub" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.75rem;background:var(--azure2);color:var(--white);padding:0.45rem 1rem;border-radius:4px;font-size:0.78rem;font-weight:600;text-decoration:none;">Seguir no Instagram →</a>
+          <p class="contato-value">@nexxumrh</p>
+          <a href="https://instagram.com/nexxumrh" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.75rem;background:var(--azure2);color:var(--white);padding:0.45rem 1rem;border-radius:4px;font-size:0.78rem;font-weight:600;text-decoration:none;">Seguir no Instagram →</a>
         </div>
       </div>
     </div>
